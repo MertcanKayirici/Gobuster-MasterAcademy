@@ -125,7 +125,7 @@ Explore some of the learning materials and practical resources included in the a
     </td>
     <td align="center" width="50%">
       <strong>Knowledge Quiz</strong><br><br>
-      <img src="Assets/Screenshots/	04-quizzes-overview.png" width="100%" alt="Gobuster Quiz Preview">
+      <img src="Assets/Screenshots/04-quizzes-overview.png" width="100%" alt="Gobuster Quiz Preview">
     </td>
   </tr>
   <tr>
