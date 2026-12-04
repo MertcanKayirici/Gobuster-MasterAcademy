@@ -84,7 +84,7 @@ Whether you are beginning your web enumeration journey or expanding your penetra
 ## 🤖 AI Learning Assistant
 
 <p align="center">
-  <img src="Assets/Screenshots/06-gpt-home.png" alt="Gobuster Master Academy AI Assistant" width="650">
+  <img src="Assets/Screenshots/01-gobuster-master-academy.png" alt="Gobuster Master Academy AI Assistant" width="650">
 </p>
 
 <p align="center">
@@ -121,31 +121,21 @@ Explore some of the learning materials and practical resources included in the a
   <tr>
     <td align="center" width="50%">
       <strong>Cheat Sheet</strong><br><br>
-      <img src="Assets/Screenshots/01-cheatsheet-preview.png" width="100%" alt="Gobuster Cheat Sheet">
-    </td>
-    <td align="center" width="50%">
-      <strong>Installation Guide</strong><br><br>
-      <img src="Assets/Screenshots/02-installation-guide.png" width="100%" alt="Gobuster Installation Guide">
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <strong>Hands-on Lab</strong><br><br>
-      <img src="Assets/Screenshots/03-installation-lab.png" width="100%" alt="Gobuster Hands-on Lab">
+      <img src="Assets/Screenshots/03-gobuster-cheat-sheet.png" width="100%" alt="Gobuster Cheat Sheet">
     </td>
     <td align="center" width="50%">
       <strong>Knowledge Quiz</strong><br><br>
-      <img src="Assets/Screenshots/04-quiz-preview.png" width="100%" alt="Gobuster Quiz Preview">
+      <img src="Assets/Screenshots/	04-quizzes-overview.png" width="100%" alt="Gobuster Quiz Preview">
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <strong>Answer Key & Explanations</strong><br><br>
-      <img src="Assets/Screenshots/05-answer-key-preview.png" width="100%" alt="Gobuster Answer Key Preview">
+      <img src="Assets/Screenshots/05-quiz-answer-key.png" width="100%" alt="Gobuster Answer Key Preview">
     </td>
     <td align="center" width="50%">
       <strong>AI Learning Assistant</strong><br><br>
-      <img src="Assets/Screenshots/06-gpt-home.png" width="100%" alt="Gobuster AI Assistant Preview">
+      <img src="Assets/Screenshots/02-academy-activation.png" width="100%" alt="Gobuster AI Assistant Preview">
     </td>
   </tr>
 </table>
